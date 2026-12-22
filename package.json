@@ -9,11 +9,14 @@
     "start": "node scripts/migrate.mjs && node dist/server/entry.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "^9.5.5",
-    "astro": "^5.18.2",
+    "@astrojs/node": "^11.2.2",
+    "astro": "^7.5.3",
     "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=22.23.4"
   }
 }
